@@ -32,14 +32,88 @@ footer{border-top:1px solid var(--line);display:flex;justify-content:space-betwe
 @media(max-width:800px){.page{padding:0 30px}header{height:88px}.hero{gap:20px}h1{font-size:53px}.intro{font-size:19px}.actions{gap:15px}.primary{gap:14px;padding:14px 17px}.art-panel{padding-top:25px}.thought{margin-top:45px}}
 @media(max-width:600px){.page{padding:0 24px}header{height:80px}.header-link a:first-child{display:none}main{padding:43px 0 32px}.hero{grid-template-columns:1fr;gap:18px}h1{font-size:clamp(49px,12vw,70px);margin-bottom:22px}.eyebrow{margin-bottom:20px}.intro{max-width:310px;font-size:20px}.actions{margin-top:26px;gap:24px}figure{max-width:390px;width:100%;margin:6px auto 0;padding-top:0}.art-panel{padding-top:22px;border-radius:46% 46% 14px 14px}.figure-note{font-size:9px}.thought{margin-top:29px;padding-top:23px}footer{flex-direction:column;gap:8px;padding:22px 0}.identity{font-size:13px}.mark{width:32px;height:32px}}
 @media(max-width:600px){figure{display:none}.hero{gap:0}main{padding:42px 0 32px}.thought{margin-top:42px}h1{font-size:clamp(46px,12vw,68px)}.intro{font-size:19px}.eyebrow{font-size:10px;letter-spacing:.16em}}
+
+/* Contact dialog; original page layout is unchanged. */
+.contact-dialog{width:min(480px,calc(100% - 32px));max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);padding:28px;border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);box-shadow:0 16px 70px #16243d26;overflow:auto}
+.contact-dialog::backdrop{background:#16243d66}.contact-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.contact-top h2{font-size:26px;font-weight:500;letter-spacing:-.04em;margin:0}.contact-dialog button{font:inherit;cursor:pointer}.contact-close{border:0;background:transparent;color:var(--muted);padding:5px 10px;font-size:22px!important}.contact-intro,.contact-note,.contact-status{font-size:13px;line-height:1.55;color:var(--muted)}.contact-dialog form{display:grid;gap:13px}.contact-dialog label{display:grid;gap:6px;font-size:13px;font-weight:600}.contact-dialog input,.contact-dialog textarea{width:100%;border:1px solid #c5d0e3;border-radius:7px;padding:11px 12px;font:inherit;font-weight:400;background:#fff;color:var(--ink)}.contact-dialog textarea{min-height:110px;resize:vertical}.contact-dialog :is(input,textarea,button):focus-visible{outline:2px solid var(--blue);outline-offset:3px}.contact-send{justify-content:center;border:0;width:100%;font-size:14px!important}.contact-send:disabled{opacity:.6;cursor:progress}.contact-status{margin:0;white-space:pre-wrap}.contact-status[data-error="true"]{color:#a12727}.contact-fallback{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;line-height:1.6}.contact-copy{background:transparent;border:0;color:var(--blue);padding:6px}.contact-fallback a{text-decoration:underline;text-underline-offset:3px}.contact-note{font-size:11px;margin:0}.contact-dialog .contact-trap{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+@media(max-width:600px){.contact-dialog{padding:21px}}
 </style>
 </head>
 <body><div class="page">
-<header><a class="identity" href="https://khomutov.org/" aria-label="Alexander Khomutov — home"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M16 48V24L24 16H40L48 24V48M16 36H48"/></svg>Alexander Khomutov</a><nav class="header-link" aria-label="Contact links"><a href="https://orcid.org/0009-0006-6232-6091" rel="me noopener">ORCID <span aria-hidden="true">↗</span></a><a href="mailto:alex@khomutov.org">Email <span aria-hidden="true">↗</span></a></nav></header>
-<main><section class="hero" aria-labelledby="name"><div><p class="eyebrow"><span class="dot"></span>Independent researcher</p><h1 id="name">Alexander<br><span>Khomutov.</span></h1><p class="intro">Not everything is explained yet.<br>Science, however, keeps moving.</p><div class="actions"><a class="primary" href="mailto:alex@khomutov.org">Get in touch <span class="arrow" aria-hidden="true">↗</span></a><a class="secondary" href="https://orcid.org/0009-0006-6232-6091" rel="me noopener">Research profile <span aria-hidden="true">↗</span></a></div></div><figure><div class="art-panel"><img src="scientist-coffee.webp" width="1536" height="1024" alt="An independent researcher drinking coffee while working at a computer"></div><figcaption class="figure-note">A little coffee. A little curiosity.</figcaption></figure></section>
+<header><a class="identity" href="https://khomutov.org/" aria-label="Alexander Khomutov — home"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M16 48V24L24 16H40L48 24V48M16 36H48"/></svg>Alexander Khomutov</a><nav class="header-link" aria-label="Contact links"><a href="https://orcid.org/0009-0006-6232-6091" rel="me noopener">ORCID <span aria-hidden="true">↗</span></a><a href="mailto:alex@khomutov.org" data-contact>Email <span aria-hidden="true">↗</span></a></nav></header>
+<main><section class="hero" aria-labelledby="name"><div><p class="eyebrow"><span class="dot"></span>Independent researcher</p><h1 id="name">Alexander<br><span>Khomutov.</span></h1><p class="intro">Not everything is explained yet.<br>Science, however, keeps moving.</p><div class="actions"><a class="primary" href="mailto:alex@khomutov.org" data-contact>Get in touch <span class="arrow" aria-hidden="true">↗</span></a><a class="secondary" href="https://orcid.org/0009-0006-6232-6091" rel="me noopener">Research profile <span aria-hidden="true">↗</span></a></div></div><figure><div class="art-panel"><img src="scientist-coffee.webp" width="1536" height="1024" alt="An independent researcher drinking coffee while working at a computer"></div><figcaption class="figure-note">A little coffee. A little curiosity.</figcaption></figure></section>
 <aside class="thought"><span class="thought-index" aria-hidden="true">01 /</span><p>Compute grows exponentially.<br><strong>Understanding grows as it pleases.</strong></p></aside></main>
-<footer><a href="mailto:alex@khomutov.org">alex@khomutov.org</a><span>ORCID <a href="https://orcid.org/0009-0006-6232-6091" rel="me noopener">0009-0006-6232-6091</a></span></footer>
-</div></body></html>
+<footer><a href="mailto:alex@khomutov.org" data-contact>alex@khomutov.org</a><span>ORCID <a href="https://orcid.org/0009-0006-6232-6091" rel="me noopener">0009-0006-6232-6091</a></span></footer>
+</div>
+<dialog id="contact-dialog" class="contact-dialog" aria-labelledby="contact-title">
+<div class="contact-top"><h2 id="contact-title">Get in touch</h2><button class="contact-close" id="contact-close" type="button" aria-label="Close">×</button></div>
+<p class="contact-intro">Send a message directly from this website. A confirmation will be sent to your email address.</p>
+<form id="contact-form">
+<label>Your name <input name="name" autocomplete="name" maxlength="120"></label>
+<label>Your email <input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+<label>Message <textarea name="message" rows="5" required maxlength="4000"></textarea></label>
+<div class="contact-trap" aria-hidden="true"><label>Leave this field empty <input name="website" tabindex="-1" autocomplete="off"></label></div>
+<p class="contact-note">Your email and message will be used to respond to your inquiry and send a confirmation.</p>
+<button type="submit" class="primary contact-send">Send message</button>
+<p id="contact-status" class="contact-status" role="status" aria-live="polite"></p>
+</form>
+<div class="contact-fallback">Prefer email? <span id="contact-address">alex@khomutov.org</span> <button type="button" class="contact-copy" id="contact-copy">Copy address</button><br><a href="mailto:alex@khomutov.org">Open email application</a><p class="contact-status" id="copy-status" role="status"></p></div>
+</dialog>
+<script>
+(() => {
+  'use strict';
+  // Deployment must remain gated on a verified server-side contact API.
+  const endpoint = 'https://contact.khomutov.org/api/contact';
+  const dialog = document.getElementById('contact-dialog');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
+  const form = document.getElementById('contact-form');
+  const status = document.getElementById('contact-status');
+  const send = form.querySelector('button[type="submit"]');
+  let opener = null, requestId = null, requestPayload = null;
+  document.querySelectorAll('a[data-contact]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      event.preventDefault();
+      opener = link;
+      dialog.showModal();
+    });
+  });
+  document.getElementById('contact-close').addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => { if (opener) opener.focus(); });
+  document.getElementById('contact-copy').addEventListener('click', async () => {
+    const out = document.getElementById('copy-status');
+    try { await navigator.clipboard.writeText('alex@khomutov.org'); out.textContent = 'Email address copied.'; }
+    catch (_) { out.textContent = 'Please select and copy alex@khomutov.org manually.'; }
+  });
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (send.disabled) return;
+    const values = Object.fromEntries(new FormData(form));
+    const data = { name: values.name.trim(), email: values.email.trim(), message: values.message.trim(), website: values.website };
+    if (!data.message) { status.dataset.error = 'true'; status.textContent = 'Please enter a message.'; return; }
+    const fingerprint = JSON.stringify(data);
+    if (!requestId || requestPayload !== fingerprint) {
+      requestId = crypto.randomUUID(); requestPayload = fingerprint;
+    }
+    send.disabled = true; status.dataset.error = 'false'; status.textContent = 'Sending…';
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 20000);
+    try {
+      const response = await fetch(endpoint, {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...data,request_id:requestId}),credentials:'omit',cache:'no-store',signal:controller.signal});
+      const result = await response.json();
+      if (!response.ok || result.accepted !== true || typeof result.receipt !== 'string' || !result.receipt) throw new Error('not confirmed');
+      if (result.confirmation === 'sent') status.textContent = 'Your message has been received. A confirmation email has been sent. Reference: ' + result.receipt;
+      else if (result.confirmation === 'queued') status.textContent = 'Your message has been received. A confirmation email is queued. Reference: ' + result.receipt;
+      else status.textContent = 'Your message has been received, but email confirmation could not be verified. Reference: ' + result.receipt;
+      form.reset(); requestId = null; requestPayload = null;
+    } catch (_) {
+      status.dataset.error = 'true';
+      status.textContent = 'We could not confirm submission. Please try again or email alex@khomutov.org directly. Your message has been kept in the form.';
+    } finally { clearTimeout(timer); send.disabled = false; }
+  });
+})();
+</script>
+</body></html>
 
 
 
