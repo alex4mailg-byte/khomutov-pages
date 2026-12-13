@@ -4,280 +4,42 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alexander Khomutov</title>
-<meta name="description" content="Alexander Khomutov — ORCID 0009-0006-6232-6091, alex@khomutov.org">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#131311" media="(prefers-color-scheme: dark)">
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Alexander Khomutov">
-<meta property="og:description" content="ORCID 0009-0006-6232-6091 · alex@khomutov.org">
-<meta property="og:url" content="https://khomutov.org/">
+<meta name="description" content="Alexander Khomutov — independent researcher. ORCID 0009-0006-6232-6091. Get in touch: alex@khomutov.org.">
+<meta name="theme-color" content="#f8faff">
 <link rel="canonical" href="https://khomutov.org/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-blue.ico" sizes="any">
+<link rel="icon" href="favicon-blue.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon-blue.png">
 <style>
-  :root{
-    --bg:#fbfaf7; --ink:#23201c; --muted:#6f685e; --line:#e2ddd2;
-    --accent:#c95f2b; --accent2:#2f8f83; --stripe:#ffffff;
-  }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --bg:#131311; --ink:#ece7dd; --muted:#9a9388; --line:#2c2a25;
-      --accent:#e8763c; --accent2:#4fb3a5; --stripe:#e4ddd0;
-    }
-  }
-  :root[data-theme="dark"]{
-    --bg:#131311; --ink:#ece7dd; --muted:#9a9388; --line:#2c2a25;
-    --accent:#e8763c; --accent2:#4fb3a5; --stripe:#e4ddd0;
-  }
-  *{box-sizing:border-box}
-  html,body{margin:0;padding:0}
-  body{
-    background:var(--bg); color:var(--ink);
-    font:400 17px/1.6 "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
-    min-height:100vh; display:flex; flex-direction:column;
-    -webkit-font-smoothing:antialiased;
-  }
-  main{
-    width:100%; max-width:640px; margin:auto;
-    padding:56px 16px 40px;
-  }
-  h1{
-    font-size:clamp(27px,6.4vw,40px); line-height:1.15; font-weight:600;
-    text-transform:uppercase; letter-spacing:.02em; margin:0 0 28px;
-  }
-  .meta{margin:0 0 40px; padding:0; border-top:1px solid var(--line)}
-  .row{
-    display:flex; flex-wrap:wrap; gap:4px 16px; align-items:baseline;
-    padding:12px 0; border-bottom:1px solid var(--line);
-  }
-  .k{
-    flex:0 0 96px; font-family:ui-sans-serif,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    font-size:12.5px; letter-spacing:.09em; text-transform:uppercase; color:var(--muted);
-  }
-  .v{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace; font-size:15.5px; word-break:break-word}
-  a{color:inherit; text-decoration:none; border-bottom:1px solid var(--accent); padding-bottom:1px}
-  a:hover{color:var(--accent)}
-  figure{margin:0}
-  .art{display:block; width:100%; height:auto; max-width:540px; margin:10px auto 6px; overflow:visible}
-  .art .s{fill:none; stroke:var(--ink); stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
-  .art .thin{stroke-width:1.4}
-  .art .dash{stroke-dasharray:3 8}
-  .art .fill-bg{fill:var(--bg)}
-  .art .fill-paper{fill:var(--stripe)}
-  .art .fill-acc{fill:var(--accent); stroke:none}
-  .art .fill-acc2{fill:var(--accent2); stroke:none}
-  .art .op{opacity:.45}
-  .art .acc{stroke:var(--accent)}
-  .art .fill-ink{fill:var(--ink); stroke:none}
-  figcaption{text-align:center; margin-top:8px}
-  .joke{margin:0 auto; max-width:30em; font-size:18px}
-  .fine{
-    margin:14px auto 0; max-width:34em; color:var(--muted);
-    font-family:ui-sans-serif,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    font-size:13.5px; line-height:1.5;
-  }
-  @media (max-width:420px){ main{padding-top:36px} .k{flex-basis:100%} }
+:root{color-scheme:light;--paper:#f8faff;--ink:#16243d;--blue:#2358e8;--muted:#64718a;--line:#dce3f0}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid var(--blue);outline-offset:6px}a:hover{color:var(--blue)}
+.page{max-width:1240px;margin:auto;padding:0 64px;min-height:100svh;display:flex;flex-direction:column}
+header{height:116px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.identity{display:flex;align-items:center;gap:13px;font-size:14px;font-weight:600;letter-spacing:-.2px}.mark{width:36px;height:36px;border-radius:10px;background:var(--blue);padding:4px;display:block}.mark path{stroke:#fff;stroke-width:8;fill:none;stroke-linecap:square;stroke-linejoin:miter}
+.header-link{font-size:13px;color:var(--muted);display:flex;gap:24px}.arrow{font-size:18px}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:62px 0 46px}
+.hero{display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:36px}
+.eyebrow{display:flex;align-items:center;gap:10px;text-transform:uppercase;font-size:11px;letter-spacing:.2em;color:var(--blue);font-weight:700;margin:0 0 23px}.dot{height:6px;width:6px;background:var(--blue);border-radius:50%}
+h1{font-size:clamp(48px,5.8vw,76px);font-weight:500;line-height:1.04;letter-spacing:-.065em;margin:0 0 28px}h1 span{color:var(--blue)}
+.intro{font-family:Georgia,'Times New Roman',serif;font-size:22px;line-height:1.55;max-width:330px;margin:0;color:#526079}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:22px;margin-top:32px;font-size:13px}
+.primary{display:inline-flex;align-items:center;gap:27px;background:var(--blue);color:white;padding:15px 20px;border-radius:7px;transition:background .15s}.primary:hover{color:white;background:#1845bd}.secondary{display:inline-flex;align-items:center;gap:9px;border-bottom:1px solid #a5b8e9;padding:10px 0}
+figure{margin:0;position:relative;padding:28px 0 0}.art-panel{background:#edf2ff;border-radius:48% 48% 16px 16px;overflow:hidden;position:relative;padding:35px 0 8px}.art-panel img{display:block;width:100%;height:auto;mix-blend-mode:multiply;filter:grayscale(1) contrast(1.12);opacity:.85}.figure-note{font-family:ui-monospace,Consolas,monospace;font-size:10px;color:#687899;letter-spacing:.09em;text-align:right;margin:16px 4px 0;text-transform:uppercase}
+.thought{border-top:1px solid var(--line);margin-top:62px;padding-top:25px;display:flex;gap:20px;align-items:baseline}.thought-index{color:var(--blue);font-size:11px;font-family:ui-monospace,Consolas,monospace}.thought p{font-size:13px;line-height:1.65;color:var(--muted);margin:0}.thought strong{color:var(--ink);font-weight:400}
+footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;padding:23px 0 28px;font-size:11px;color:var(--muted);line-height:1.6}footer a{border-bottom:1px solid #b9c8e3}
+@media(min-width:1400px){main{padding-top:85px;padding-bottom:65px}.thought{margin-top:85px}}
+@media(max-width:800px){.page{padding:0 30px}header{height:88px}.hero{gap:20px}h1{font-size:53px}.intro{font-size:19px}.actions{gap:15px}.primary{gap:14px;padding:14px 17px}.art-panel{padding-top:25px}.thought{margin-top:45px}}
+@media(max-width:600px){.page{padding:0 24px}header{height:80px}.header-link a:first-child{display:none}main{padding:43px 0 32px}.hero{grid-template-columns:1fr;gap:18px}h1{font-size:clamp(49px,12vw,70px);margin-bottom:22px}.eyebrow{margin-bottom:20px}.intro{max-width:310px;font-size:20px}.actions{margin-top:26px;gap:24px}figure{max-width:390px;width:100%;margin:6px auto 0;padding-top:0}.art-panel{padding-top:22px;border-radius:46% 46% 14px 14px}.figure-note{font-size:9px}.thought{margin-top:29px;padding-top:23px}footer{flex-direction:column;gap:8px;padding:22px 0}.identity{font-size:13px}.mark{width:32px;height:32px}}
+@media(max-width:600px){figure{display:none}.hero{gap:0}main{padding:42px 0 32px}.thought{margin-top:42px}h1{font-size:clamp(46px,12vw,68px)}.intro{font-size:19px}.eyebrow{font-size:10px;letter-spacing:.16em}}
 </style>
 </head>
-<body>
-<main>
-  <h1>Alexander Khomutov</h1>
+<body><div class="page">
+<header><a class="identity" href="https://khomutov.org/" aria-label="Alexander Khomutov — home"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M16 48V24L24 16H40L48 24V48M16 36H48"/></svg>Alexander Khomutov</a><nav class="header-link" aria-label="Contact links"><a href="https://orcid.org/0009-0006-6232-6091" rel="me noopener">ORCID <span aria-hidden="true">↗</span></a><a href="mailto:alex@khomutov.org">Email <span aria-hidden="true">↗</span></a></nav></header>
+<main><section class="hero" aria-labelledby="name"><div><p class="eyebrow"><span class="dot"></span>Independent researcher</p><h1 id="name">Alexander<br><span>Khomutov.</span></h1><p class="intro">Not everything is explained yet.<br>Science, however, keeps moving.</p><div class="actions"><a class="primary" href="mailto:alex@khomutov.org">Get in touch <span class="arrow" aria-hidden="true">↗</span></a><a class="secondary" href="https://orcid.org/0009-0006-6232-6091" rel="me noopener">Research profile <span aria-hidden="true">↗</span></a></div></div><figure><div class="art-panel"><img src="scientist-coffee.webp" width="1536" height="1024" alt="An independent researcher drinking coffee while working at a computer"></div><figcaption class="figure-note">A little coffee. A little curiosity.</figcaption></figure></section>
+<aside class="thought"><span class="thought-index" aria-hidden="true">01 /</span><p>Compute grows exponentially.<br><strong>Understanding grows as it pleases.</strong></p></aside></main>
+<footer><a href="mailto:alex@khomutov.org">alex@khomutov.org</a><span>ORCID <a href="https://orcid.org/0009-0006-6232-6091" rel="me noopener">0009-0006-6232-6091</a></span></footer>
+</div></body></html>
 
-  <div class="meta">
-    <div class="row">
-      <div class="k">ORCID</div>
-      <div class="v"><a href="https://orcid.org/0009-0006-6232-6091" rel="me noopener">0009-0006-6232-6091</a></div>
-    </div>
-    <div class="row">
-      <div class="k">Email</div>
-      <div class="v"><a id="mail" href="#"><span>alex</span>&#64;<span>khomutov.org</span></a></div>
-    </div>
-  </div>
 
-  <figure>
-    <svg viewBox="0 0 480 210" class="art" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="artTitle">
-      <title id="artTitle">A machine room: a row of racks holding accelerator boards, an overhead cable tray, and a console with two monitors</title>
-      <path class="s" d="M10 22 H352 M10 30 H352"/>
-      <path class="s thin op" d="M40 22 v8 M84 22 v8 M128 22 v8 M172 22 v8 M216 22 v8 M260 22 v8 M304 22 v8"/>
-      <path class="s thin op" d="M46 30 C50 36 46 40 44 46 M110 30 C114 36 110 40 108 46 M174 30 C178 36 174 40 172 46 M238 30 C242 36 238 40 236 46 M300 30 C312 40 326 54 332 74"/>
-      <rect class="s fill-bg" x="14" y="46" width="54" height="144" rx="3"/>
-      <rect class="s thin" x="19" y="53" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M23 55.6 h9 M23 58 h9 M23 60.4 h9"/>
-      <circle class="fill-acc" cx="56" cy="56" r="1.5"/>
-      <circle class="fill-ink op" cx="56" cy="60" r="1.5"/>
-      <rect class="s thin" x="19" y="68" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M23 70.6 h9 M23 73 h9 M23 75.4 h9"/>
-      <circle class="fill-acc2" cx="56" cy="71" r="1.5"/>
-      <circle class="fill-ink op" cx="56" cy="75" r="1.5"/>
-      <rect class="s thin" x="19" y="83" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M23 85.6 h9 M23 88 h9 M23 90.4 h9"/>
-      <circle class="fill-acc2" cx="56" cy="86" r="1.5"/>
-      <circle class="fill-ink op" cx="56" cy="90" r="1.5"/>
-      <rect class="s thin" x="19" y="98" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M23 100.6 h9 M23 103 h9 M23 105.4 h9"/>
-      <circle class="fill-acc" cx="56" cy="101" r="1.5"/>
-      <circle class="fill-ink op" cx="56" cy="105" r="1.5"/>
-      <rect class="s thin" x="19" y="113" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M23 115.6 h9 M23 118 h9 M23 120.4 h9"/>
-      <circle class="fill-acc2" cx="56" cy="116" r="1.5"/>
-      <circle class="fill-ink op" cx="56" cy="120" r="1.5"/>
-      <rect class="s thin" x="19" y="128" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M23 130.6 h9 M23 133 h9 M23 135.4 h9"/>
-      <circle class="fill-acc2" cx="56" cy="131" r="1.5"/>
-      <circle class="fill-ink op" cx="56" cy="135" r="1.5"/>
-      <rect class="s thin" x="19" y="143" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M23 145.6 h9 M23 148 h9 M23 150.4 h9"/>
-      <circle class="fill-acc" cx="56" cy="146" r="1.5"/>
-      <circle class="fill-ink op" cx="56" cy="150" r="1.5"/>
-      <rect class="s thin" x="19" y="158" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M23 160.6 h9 M23 163 h9 M23 165.4 h9"/>
-      <circle class="fill-acc2" cx="56" cy="161" r="1.5"/>
-      <circle class="fill-ink op" cx="56" cy="165" r="1.5"/>
-      <rect class="s thin" x="19" y="173" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M23 175.6 h9 M23 178 h9 M23 180.4 h9"/>
-      <circle class="fill-acc2" cx="56" cy="176" r="1.5"/>
-      <circle class="fill-ink op" cx="56" cy="180" r="1.5"/>
-      <rect class="s fill-bg" x="74" y="46" width="54" height="144" rx="3"/>
-      <path class="s thin" d="M78 56 H124 M78 180 H124"/>
-      <rect class="s thin fill-bg" x="79" y="58" width="5" height="120" rx="1"/>
-      <path class="s thin op" d="M80 66 h3 M80 80 h3 M80 94 h3 M80 108 h3 M80 122 h3 M80 136 h3"/>
-      <circle class="fill-acc2" cx="81.5" cy="172" r="1.5"/>
-      <rect class="s thin fill-bg" x="87" y="58" width="5" height="120" rx="1"/>
-      <path class="s thin op" d="M88 66 h3 M88 80 h3 M88 94 h3 M88 108 h3 M88 122 h3 M88 136 h3"/>
-      <circle class="fill-acc" cx="89.5" cy="172" r="1.5"/>
-      <rect class="s thin fill-bg" x="95" y="58" width="5" height="120" rx="1"/>
-      <path class="s thin op" d="M96 66 h3 M96 80 h3 M96 94 h3 M96 108 h3 M96 122 h3 M96 136 h3"/>
-      <circle class="fill-acc2" cx="97.5" cy="172" r="1.5"/>
-      <rect class="s thin fill-bg" x="103" y="58" width="5" height="120" rx="1"/>
-      <path class="s thin op" d="M104 66 h3 M104 80 h3 M104 94 h3 M104 108 h3 M104 122 h3 M104 136 h3"/>
-      <circle class="fill-acc" cx="105.5" cy="172" r="1.5"/>
-      <rect class="s thin fill-bg" x="111" y="58" width="5" height="120" rx="1"/>
-      <path class="s thin op" d="M112 66 h3 M112 80 h3 M112 94 h3 M112 108 h3 M112 122 h3 M112 136 h3"/>
-      <circle class="fill-acc2" cx="113.5" cy="172" r="1.5"/>
-      <rect class="s thin fill-bg" x="119" y="58" width="5" height="120" rx="1"/>
-      <path class="s thin op" d="M120 66 h3 M120 80 h3 M120 94 h3 M120 108 h3 M120 122 h3 M120 136 h3"/>
-      <circle class="fill-acc" cx="121.5" cy="172" r="1.5"/>
-      <path class="s thin op" d="M78 150 H124"/>
-      <rect class="s fill-bg" x="134" y="46" width="54" height="144" rx="3"/>
-      <rect class="s thin" x="139" y="53" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M143 55.6 h9 M143 58 h9 M143 60.4 h9"/>
-      <circle class="fill-acc2" cx="176" cy="56" r="1.5"/>
-      <circle class="fill-ink op" cx="176" cy="60" r="1.5"/>
-      <rect class="s thin" x="139" y="68" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M143 70.6 h9 M143 73 h9 M143 75.4 h9"/>
-      <circle class="fill-acc" cx="176" cy="71" r="1.5"/>
-      <circle class="fill-ink op" cx="176" cy="75" r="1.5"/>
-      <rect class="s thin" x="139" y="83" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M143 85.6 h9 M143 88 h9 M143 90.4 h9"/>
-      <circle class="fill-acc2" cx="176" cy="86" r="1.5"/>
-      <circle class="fill-ink op" cx="176" cy="90" r="1.5"/>
-      <rect class="s thin" x="139" y="98" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M143 100.6 h9 M143 103 h9 M143 105.4 h9"/>
-      <circle class="fill-acc2" cx="176" cy="101" r="1.5"/>
-      <circle class="fill-ink op" cx="176" cy="105" r="1.5"/>
-      <rect class="s thin" x="139" y="113" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M143 115.6 h9 M143 118 h9 M143 120.4 h9"/>
-      <circle class="fill-acc" cx="176" cy="116" r="1.5"/>
-      <circle class="fill-ink op" cx="176" cy="120" r="1.5"/>
-      <rect class="s thin" x="139" y="128" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M143 130.6 h9 M143 133 h9 M143 135.4 h9"/>
-      <circle class="fill-acc2" cx="176" cy="131" r="1.5"/>
-      <circle class="fill-ink op" cx="176" cy="135" r="1.5"/>
-      <rect class="s thin" x="139" y="143" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M143 145.6 h9 M143 148 h9 M143 150.4 h9"/>
-      <circle class="fill-acc2" cx="176" cy="146" r="1.5"/>
-      <circle class="fill-ink op" cx="176" cy="150" r="1.5"/>
-      <rect class="s thin" x="139" y="158" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M143 160.6 h9 M143 163 h9 M143 165.4 h9"/>
-      <circle class="fill-acc" cx="176" cy="161" r="1.5"/>
-      <circle class="fill-ink op" cx="176" cy="165" r="1.5"/>
-      <rect class="s thin" x="139" y="173" width="44" height="10" rx="1.5"/>
-      <path class="s thin op" d="M143 175.6 h9 M143 178 h9 M143 180.4 h9"/>
-      <circle class="fill-acc2" cx="176" cy="176" r="1.5"/>
-      <circle class="fill-ink op" cx="176" cy="180" r="1.5"/>
-      <rect class="s fill-bg" x="194" y="46" width="54" height="144" rx="3"/>
-      <path class="s thin" d="M198 56 H244 M198 180 H244"/>
-      <rect class="s thin fill-bg" x="199" y="58" width="5" height="120" rx="1"/>
-      <path class="s thin op" d="M200 66 h3 M200 80 h3 M200 94 h3 M200 108 h3 M200 122 h3 M200 136 h3"/>
-      <circle class="fill-acc2" cx="201.5" cy="172" r="1.5"/>
-      <rect class="s thin fill-bg" x="207" y="58" width="5" height="120" rx="1"/>
-      <path class="s thin op" d="M208 66 h3 M208 80 h3 M208 94 h3 M208 108 h3 M208 122 h3 M208 136 h3"/>
-      <circle class="fill-acc" cx="209.5" cy="172" r="1.5"/>
-      <rect class="s thin fill-bg" x="215" y="58" width="5" height="120" rx="1"/>
-      <path class="s thin op" d="M216 66 h3 M216 80 h3 M216 94 h3 M216 108 h3 M216 122 h3 M216 136 h3"/>
-      <circle class="fill-acc2" cx="217.5" cy="172" r="1.5"/>
-      <rect class="s thin fill-bg" x="223" y="58" width="5" height="120" rx="1"/>
-      <path class="s thin op" d="M224 66 h3 M224 80 h3 M224 94 h3 M224 108 h3 M224 122 h3 M224 136 h3"/>
-      <circle class="fill-acc" cx="225.5" cy="172" r="1.5"/>
-      <rect class="s thin fill-bg" x="231" y="58" width="5" height="120" rx="1"/>
-      <path class="s thin op" d="M232 66 h3 M232 80 h3 M232 94 h3 M232 108 h3 M232 122 h3 M232 136 h3"/>
-      <circle class="fill-acc2" cx="233.5" cy="172" r="1.5"/>
-      <rect class="s thin fill-bg" x="239" y="58" width="5" height="120" rx="1"/>
-      <path class="s thin op" d="M240 66 h3 M240 80 h3 M240 94 h3 M240 108 h3 M240 122 h3 M240 136 h3"/>
-      <circle class="fill-acc" cx="241.5" cy="172" r="1.5"/>
-      <path class="s thin op" d="M198 150 H244"/>
-      <path class="s" d="M8 190 H472"/>
-      <path class="s thin op" d="M30 190 v8 M78 190 v8 M126 190 v8 M174 190 v8 M222 190 v8 M270 190 v8 M318 190 v8 M366 190 v8 M414 190 v8 M462 190 v8 M8 198 H472"/>
-      <path class="s" d="M258 150 H472 M258 150 v6 H472 v-6 M268 156 v34 M462 156 v34"/>
-      <rect class="s fill-bg" x="268" y="76" width="94" height="66" rx="4"/>
-      <path class="s thin" d="M307.0 142 l-3 8 h22 l-3 -8 Z"/>
-      <path class="s" d="M299.0 150 h32"/>
-      <path class="s thin" d="M279 132 V86 M279 132 H352"/>
-      <path class="s thin" d="M280 92 C292 112 302 122 314 126 C326 129 338 130 351 130"/>
-      <path class="s thin acc op" d="M280 96 C292 116 302 125 314 128 C326 131 338 132 351 132"/>
-      <rect class="s fill-bg" x="372" y="76" width="94" height="66" rx="4"/>
-      <path class="s thin" d="M411.0 142 l-3 8 h22 l-3 -8 Z"/>
-      <path class="s" d="M403.0 150 h32"/>
-      <rect class="fill-acc2 op" x="382" y="86" width="7" height="7" rx="1"/>
-      <rect class="s thin op" x="391" y="86" width="7" height="7" rx="1"/>
-      <rect class="s thin op" x="400" y="86" width="7" height="7" rx="1"/>
-      <rect class="fill-acc2 op" x="409" y="86" width="7" height="7" rx="1"/>
-      <rect class="fill-ink op" x="418" y="86" width="7" height="7" rx="1"/>
-      <rect class="fill-ink op" x="427" y="86" width="7" height="7" rx="1"/>
-      <rect class="fill-acc2 op" x="436" y="86" width="7" height="7" rx="1"/>
-      <rect class="s thin op" x="445" y="86" width="7" height="7" rx="1"/>
-      <rect class="s thin op" x="382" y="95" width="7" height="7" rx="1"/>
-      <rect class="s thin op" x="391" y="95" width="7" height="7" rx="1"/>
-      <rect class="fill-acc2 op" x="400" y="95" width="7" height="7" rx="1"/>
-      <rect class="fill-ink op" x="409" y="95" width="7" height="7" rx="1"/>
-      <rect class="fill-ink op" x="418" y="95" width="7" height="7" rx="1"/>
-      <rect class="fill-acc2 op" x="427" y="95" width="7" height="7" rx="1"/>
-      <rect class="s thin op" x="436" y="95" width="7" height="7" rx="1"/>
-      <rect class="s thin op" x="445" y="95" width="7" height="7" rx="1"/>
-      <rect class="s thin op" x="382" y="104" width="7" height="7" rx="1"/>
-      <rect class="fill-acc2 op" x="391" y="104" width="7" height="7" rx="1"/>
-      <rect class="fill-ink op" x="400" y="104" width="7" height="7" rx="1"/>
-      <rect class="fill-ink op" x="409" y="104" width="7" height="7" rx="1"/>
-      <rect class="fill-acc2 op" x="418" y="104" width="7" height="7" rx="1"/>
-      <rect class="s thin op" x="427" y="104" width="7" height="7" rx="1"/>
-      <rect class="s thin op" x="436" y="104" width="7" height="7" rx="1"/>
-      <rect class="fill-acc2 op" x="445" y="104" width="7" height="7" rx="1"/>
-      <rect class="fill-acc2 op" x="382" y="113" width="7" height="7" rx="1"/>
-      <rect class="fill-ink op" x="391" y="113" width="7" height="7" rx="1"/>
-      <rect class="fill-ink op" x="400" y="113" width="7" height="7" rx="1"/>
-      <rect class="fill-acc2 op" x="409" y="113" width="7" height="7" rx="1"/>
-      <rect class="s thin op" x="418" y="113" width="7" height="7" rx="1"/>
-      <rect class="s thin op" x="427" y="113" width="7" height="7" rx="1"/>
-      <rect class="fill-acc2 op" x="436" y="113" width="7" height="7" rx="1"/>
-      <rect class="fill-ink op" x="445" y="113" width="7" height="7" rx="1"/>
-      <rect class="s thin" x="382" y="124" width="70" height="7" rx="3.5"/>
-      <rect class="fill-acc" x="384" y="126" width="26" height="3" rx="1.5"/>
-      <path class="s thin op" d="M300 168 h84 M300 172 h84 M300 176 h60"/>
-    </svg>
 
-    <figcaption>
-      <p class="joke">Not everything is explained yet. Science, however, keeps moving.</p>
-      <p class="fine">Compute grows exponentially. Understanding grows as it pleases.</p>
-    </figcaption>
-  </figure>
-</main>
-
-<script>
-// the address is assembled here so that it is not sitting in the markup in one piece
-(function(){
-  var a = document.getElementById('mail');
-  if (a) a.href = 'mailto:' + 'alex' + '@' + 'khomutov.org';
-})();
-</script>
-</body>
-</html>
